@@ -62,7 +62,8 @@ export function runAction(key: string, id: number, action: string): ActionResult
   const hold = meta.hold
   if (hold && action === hold.action) {
     const link = rows[index][hold.match_field]
-    if (!link || listRows(hold.source).some(row => row[hold.match_field] === link && row.status === hold.source_status)) {
+    // 关联模块必须存在同匹配字段且处于指定状态的记录，才放行；否则挂起该动作。
+    if (!link || !listRows(hold.source).some(row => row[hold.match_field] === link && row.status === hold.source_status)) {
       return { ok: false, message: hold.message }
     }
   }

@@ -6,6 +6,7 @@
         <RouterLink v-for="item in navItems" :key="item.path" :to="item.path" class="nav-item">
           {{ item.label }}
         </RouterLink>
+        <a class="nav-item nav-mobile" href="/mobile/sign.html">📱 移动签发</a>
       </nav>
     </aside>
     <main class="app-main">
@@ -18,5 +19,5 @@
 </template>
 
 <script setup lang="ts">
-const navItems = [{ label: "运营概览", path: "/" }, { label: "地块档案", path: "/plot" }, { label: "田间巡检", path: "/inspection" }, { label: "病虫害记录", path: "/pest" }, { label: "植保措施", path: "/treatment" }, { label: "施肥管理", path: "/fertilizer" }, { label: "灌溉记录", path: "/irrigation" }, { label: "生长监测", path: "/growth" }, { label: "播种记录", path: "/sowing" }, { label: "土壤检测", path: "/soil" }, { label: "收割测产", path: "/harvest" }, { label: "离线草稿", path: "/draft" }, { label: "同步队列", path: "/sync_queue" }, { label: "设备管理", path: "/equipment" }, { label: "任务派发", path: "/task_assign" }, { label: "GPS标点", path: "/marker" }, { label: "影像相册", path: "/photo_album" }, { label: "总结报告", path: "/report" }, { label: "离线缓存", path: "/offline_cache" }]
+const navItems = [{ label: "运营概览", path: "/" }, { label: "地块档案", path: "/plot" }, { label: "田间巡检", path: "/inspection" }, { label: "病虫害记录", path: "/pest" }, { label: "植保措施", path: "/treatment" }, { label: "施肥管理", path: "/fertilizer" }, { label: "灌溉记录", path: "/irrigation" }, { label: "生长监测", path: "/growth" }, { label: "播种记录", path: "/sowing" }, { label: "土壤检测", path: "/soil" }, { label: "收割测产", path: "/harvest" }, { label: "离线草稿", path: "/draft" }, { label: "同步队列", path: "/sync_queue" }, { label: "设备管理", path: "/equipment" }, { label: "任务派发", path: "/task_assign" }, { label: "GPS标点", path: "/marker" }, { label: "影像相册", path: "/photo_album" }, { label: "总结报告", path: "/report" }, { label: "签发申请", path: "/sign_apply" }, { label: "签发回执", path: "/sign_receipt" }, { label: "离线缓存", path: "/offline_cache" }]
 </script>

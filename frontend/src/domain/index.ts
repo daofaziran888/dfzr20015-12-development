@@ -15,6 +15,8 @@ import * as task_assign from './task_assign'
 import * as marker from './marker'
 import * as photo_album from './photo_album'
 import * as report from './report'
+import * as sign_apply from './sign_apply'
+import * as sign_receipt from './sign_receipt'
 import * as offline_cache from './offline_cache'
 
 const DOMAINS = {
@@ -35,6 +37,8 @@ const DOMAINS = {
   marker,
   photo_album,
   report,
+  sign_apply,
+  sign_receipt,
   offline_cache,
 }
 

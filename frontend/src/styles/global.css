@@ -110,6 +110,17 @@ body {
   color: #163e32;
   font-weight: 700;
 }
+a.nav-mobile {
+  display: block;
+  margin-top: 10px;
+  border: 1px dashed #6d8f83;
+  text-align: center;
+  color: #ffe2b8;
+}
+a.nav-mobile:hover {
+  background: #254d40;
+  color: #fff;
+}
 .app-main {
   min-width: 0;
   max-width: 1480px;
